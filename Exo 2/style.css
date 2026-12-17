@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: 'DM Sans', sans-serif;
+    color: #262626;
+}
+
+/* la page - colonne de gauche + tout le reste */
+.conteneur {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+/* colonne de gauche (2 cartes, une en haut une en bas) */
+.gauche {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 250px;
+}
+
+/* tout ce qui est à droite de la colonne de gauche */
+.zone-droite {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 790px;
+}
+
+.haut {
+    display: flex;
+    gap: 20px;
+}
+
+.centre {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 520px;
+}
+
+.ligne {
+    display: flex;
+    gap: 20px;
+}
+
+.carte {
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.carte img {
+    width: 100%;
+}
+
+.carte h2 {
+    font-size: 25px;
+}
+
+/* gauche */
+.create {
+    background-color: #f9eee1;
+    min-height: 400px;
+}
+
+.create h2 {
+    font-size: 30px;
+}
+
+.create i {
+    color: #7650dd;
+}
+
+.create img {
+    margin-top: 20px;
+}
+
+.intelligence {
+    background-color: #ffcb6b;
+    min-height: 400px;
+}
+
+.intelligence img {
+    margin-top: 20px;
+}
+
+/* carte violette en haut */
+.principal {
+    background-color: #7650dd;
+    color: white;
+    text-align: center;
+    min-height: 300px;
+}
+
+.principal h1 {
+    font-size: 45px;
+}
+
+.principal h1 span {
+    color: #ffcb6b;
+}
+
+.principal img {
+    width: 50%;
+    margin-top: 20px;
+}
+
+.principal p {
+    margin-top: 10px;
+}
+
+/* les 2 cartes sous la carte violette */
+.plateformes {
+    background-color: white;
+    width: 250px;
+    min-height: 240px;
+}
+
+.plateformes img {
+    margin-bottom: 20px;
+}
+
+.planning {
+    background-color: #ffcb6b;
+    width: 250px;
+    min-height: 240px;
+}
+
+.planning img {
+    margin-top: 20px;
+}
+
+/* droite */
+.programmation {
+    background-color: #dacffc;
+    width: 250px;
+}
+
+.programmation img {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* les 2 cartes du bas */
+.growth {
+    background-color: white;
+    width: 250px;
+    min-height: 235px;
+}
+
+.growth h2 {
+    font-size: 40px;
+}
+
+.growth img {
+    margin-top: 20px;
+}
+
+.followers {
+    background-color: #7650dd;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 520px;
+    min-height: 235px;
+}
+
+.followers img {
+    width: 45%;
+}

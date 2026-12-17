@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Product list with cart</title>
+</head>
+<body>
+
+  <main class="page">
+
+    <section class="produits">
+      <h1>Desserts</h1>
+
+      <!-- Ligne 1 -->
+      <div class="ligne">
+
+        <article class="carte">
+          <img class="image-produit" src="./assets/images/image-waffle-desktop.jpg" alt="Waffle with Berries">
+          <div class="zone-bouton">
+            <button class="btn-ajouter"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="categorie">Waffle</p>
+          <h2 class="nom">Waffle with Berries</h2>
+          <p class="prix">$6.50</p>
+        </article>
+
+        <article class="carte">
+          <img class="image-produit image-choisie" src="./assets/images/image-creme-brulee-desktop.jpg" alt="Vanilla Bean Crème Brûlée">
+          <div class="zone-bouton">
+            <div class="compteur">
+              <button class="btn-quantite"><img src="./assets/images/icon-decrement-quantity.svg" alt="Remove one"></button>
+              <span class="quantite-compteur">4</span>
+              <button class="btn-quantite"><img src="./assets/images/icon-increment-quantity.svg" alt="Add one"></button>
+            </div>
+          </div>
+          <p class="categorie">Crème Brûlée</p>
+          <h2 class="nom">Vanilla Bean Crème Brûlée</h2>
+          <p class="prix">$7.00</p>
+        </article>
+
+        <article class="carte">
+          <img class="image-produit" src="./assets/images/image-macaron-desktop.jpg" alt="Macaron Mix of Five">
+          <div class="zone-bouton">
+            <button class="btn-ajouter"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="categorie">Macaron</p>
+          <h2 class="nom">Macaron Mix of Five</h2>
+          <p class="prix">$8.00</p>
+        </article>
+
+      </div>
+
+      <!-- Ligne 2 -->
+      <div class="ligne">
+
+        <article class="carte">
+          <img class="image-produit image-choisie" src="./assets/images/image-tiramisu-desktop.jpg" alt="Classic Tiramisu">
+          <div class="zone-bouton">
+            <div class="compteur">
+              <button class="btn-quantite"><img src="./assets/images/icon-decrement-quantity.svg" alt="Remove one"></button>
+              <span class="quantite-compteur">1</span>
+              <button class="btn-quantite"><img src="./assets/images/icon-increment-quantity.svg" alt="Add one"></button>
+            </div>
+          </div>
+          <p class="categorie">Tiramisu</p>
+          <h2 class="nom">Classic Tiramisu</h2>
+          <p class="prix">$5.50</p>
+        </article>
+
+        <article class="carte">
+          <img class="image-produit" src="./assets/images/image-baklava-desktop.jpg" alt="Pistachio Baklava">
+          <div class="zone-bouton">
+            <button class="btn-ajouter"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="categorie">Baklava</p>
+          <h2 class="nom">Pistachio Baklava</h2>
+          <p class="prix">$4.00</p>
+        </article>
+
+        <article class="carte">
+          <img class="image-produit" src="./assets/images/image-meringue-desktop.jpg" alt="Lemon Meringue Pie">
+          <div class="zone-bouton">
+            <button class="btn-ajouter"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="categorie">Pie</p>
+          <h2 class="nom">Lemon Meringue Pie</h2>
+          <p class="prix">$5.00</p>
+        </article>
+
+      </div>
+
+      <!-- Ligne 3 -->
+      <div class="ligne">
+
+        <article class="carte">
+          <img class="image-produit" src="./assets/images/image-cake-desktop.jpg" alt="Red Velvet Cake">
+          <div class="zone-bouton">
+            <button class="btn-ajouter"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="categorie">Cake</p>
+          <h2 class="nom">Red Velvet Cake</h2>
+          <p class="prix">$4.50</p>
+        </article>
+
+        <article class="carte">
+          <img class="image-produit" src="./assets/images/image-brownie-desktop.jpg" alt="Salted Caramel Brownie">
+          <div class="zone-bouton">
+            <button class="btn-ajouter"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="categorie">Brownie</p>
+          <h2 class="nom">Salted Caramel Brownie</h2>
+          <p class="prix">$5.50</p>
+        </article>
+
+        <article class="carte">
+          <img class="image-produit image-choisie" src="./assets/images/image-panna-cotta-desktop.jpg" alt="Vanilla Panna Cotta">
+          <div class="zone-bouton">
+            <div class="compteur">
+              <button class="btn-quantite"><img src="./assets/images/icon-decrement-quantity.svg" alt="Remove one"></button>
+              <span class="quantite-compteur">2</span>
+              <button class="btn-quantite"><img src="./assets/images/icon-increment-quantity.svg" alt="Add one"></button>
+            </div>
+          </div>
+          <p class="categorie">Panna Cotta</p>
+          <h2 class="nom">Vanilla Panna Cotta</h2>
+          <p class="prix">$6.50</p>
+        </article>
+
+      </div>
+    </section>
+
+    <aside class="panier">
+      <h2 class="titre-panier">Your Cart (7)</h2>
+
+      <ul class="liste-panier">
+        <li class="article-panier">
+          <div>
+            <p class="nom-article">Classic Tiramisu</p>
+            <p class="detail-article">
+              <span class="quantite">1x</span>
+              <span class="prix-unite">@ $5.50</span>
+              <span class="prix-total">$5.50</span>
+            </p>
+          </div>
+          <button class="btn-retirer"><img src="./assets/images/icon-remove-item.svg" alt="Remove Classic Tiramisu"></button>
+        </li>
+
+        <li class="article-panier">
+          <div>
+            <p class="nom-article">Vanilla Bean Crème Brûlée</p>
+            <p class="detail-article">
+              <span class="quantite">4x</span>
+              <span class="prix-unite">@ $7.00</span>
+              <span class="prix-total">$28.00</span>
+            </p>
+          </div>
+          <button class="btn-retirer"><img src="./assets/images/icon-remove-item.svg" alt="Remove Vanilla Bean Crème Brûlée"></button>
+        </li>
+
+        <li class="article-panier">
+          <div>
+            <p class="nom-article">Vanilla Panna Cotta</p>
+            <p class="detail-article">
+              <span class="quantite">2x</span>
+              <span class="prix-unite">@ $6.50</span>
+              <span class="prix-total">$13.00</span>
+            </p>
+          </div>
+          <button class="btn-retirer"><img src="./assets/images/icon-remove-item.svg" alt="Remove Vanilla Panna Cotta"></button>
+        </li>
+      </ul>
+
+      <div class="total">
+        <p>Order Total</p>
+        <p class="montant-total">$46.50</p>
+      </div>
+
+      <div class="livraison">
+        <img src="./assets/images/icon-carbon-neutral.svg" alt="">
+        <p>This is a <strong>carbon-neutral</strong> delivery</p>
+      </div>
+
+      <button class="btn-confirmer">Confirm Order</button>
+    </aside>
+
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#"> Lenny CORBIN</a>.
+  </footer>
+</body>
+</html>
